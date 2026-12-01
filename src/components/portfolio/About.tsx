@@ -30,7 +30,7 @@ export function About() {
             </div>
           </div>
           <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-           I'm an MCA student with a 7.52 CGPA and six months of full-stack development internship experience. I enjoy building responsive, user-friendly web applications and turning ideas into practical solutions. I'm passionate about exploring modern technologies, strengthening my problem-solving skills through DSA, and continuously growing as a software developer.
+           I'm an MCA student with six months of full-stack development internship experience. I enjoy building responsive web applications, working with modern technologies, and solving real-world problems through code. I'm continuously improving my development skills and exploring new ways to build useful software.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
             Right now I'm actively preparing for Software Developer and Full
